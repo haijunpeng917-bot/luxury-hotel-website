@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aurelia Grand Hotel</title>
+    <meta
+      name="description"
+      content="Aurelia Grand Hotel is a luxury urban retreat with signature suites, fine dining, spa rituals, and private concierge service."
+    />
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Aurelia Grand Hotel home">
+        <span>Aurelia</span>
+        <small>Grand Hotel</small>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#suites">Suites</a>
+        <a href="#experiences">Experiences</a>
+        <a href="#location">Location</a>
+        <a href="#reserve">Reserve</a>
+      </nav>
+      <a class="nav-cta" href="#reserve">Book</a>
+    </header>
+
+    <main>
+      <section class="hero" id="home" aria-label="Aurelia Grand Hotel">
+        <div class="hero-media" role="img" aria-label="Luxury hotel at twilight"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Kunming · Private Luxury Retreat</p>
+          <h1>Aurelia Grand Hotel</h1>
+          <p class="hero-copy">
+            Marble calm, golden evenings, and a private concierge rhythm made for guests
+            who prefer their city stays quietly exceptional.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#reserve">Reserve a Stay</a>
+            <a class="button ghost" href="#suites">Explore Suites</a>
+          </div>
+        </div>
+        <aside class="booking-strip" aria-label="Quick booking details">
+          <div>
+            <span>Arrival</span>
+            <strong>Jul 18</strong>
+          </div>
+          <div>
+            <span>Nights</span>
+            <strong>3</strong>
+          </div>
+          <div>
+            <span>Guests</span>
+            <strong>2</strong>
+          </div>
+          <a href="#reserve">Check Availability</a>
+        </aside>
+      </section>
+
+      <section class="intro section-band">
+        <div class="section-kicker">Quiet Grandeur</div>
+        <h2>Designed for luminous evenings, slow mornings, and discreet service.</h2>
+        <p>
+          Aurelia pairs old-world hospitality with contemporary restraint: private
+          arrivals, suite dining, spa rituals, and city views softened by warm light.
+        </p>
+      </section>
+
+      <section class="suites" id="suites">
+        <div class="section-heading">
+          <p class="section-kicker">Signature Suites</p>
+          <h2>Rooms with space to arrive properly.</h2>
+        </div>
+        <div class="suite-grid">
+          <article class="suite-card">
+            <img
+              src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1200&q=85"
+              alt="Elegant suite lounge with neutral sofa and warm light"
+            />
+            <div>
+              <h3>Imperial Suite</h3>
+              <p>Panoramic lounge, marble bath, private dining for six, and butler service.</p>
+              <span>From $680 / night</span>
+            </div>
+          </article>
+          <article class="suite-card">
+            <img
+              src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1200&q=85"
+              alt="Luxury hotel room with king bed and city view"
+            />
+            <div>
+              <h3>Aurelia Terrace</h3>
+              <p>King bedroom, garden terrace, silk textiles, and evening tea service.</p>
+              <span>From $520 / night</span>
+            </div>
+          </article>
+          <article class="suite-card">
+            <img
+              src="https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=crop&w=1200&q=85"
+              alt="Refined hotel bedroom with soft lighting"
+            />
+            <div>
+              <h3>Grand Deluxe</h3>
+              <p>A calm retreat with custom linens, stone bath, and skyline breakfast.</p>
+              <span>From $390 / night</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="experiences section-band" id="experiences">
+        <div class="section-heading">
+          <p class="section-kicker">Experiences</p>
+          <h2>Everything close, nothing hurried.</h2>
+        </div>
+        <div class="experience-list">
+          <article>
+            <span>01</span>
+            <h3>Golden Hour Dining</h3>
+            <p>Seasonal tasting menus, private cellar pairings, and terrace service.</p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>Stillwater Spa</h3>
+            <p>Mineral rituals, tailored massage, and a candlelit thermal circuit.</p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>Private City Keys</h3>
+            <p>Curated galleries, discreet transfers, and after-hours reservations.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="location" id="location">
+        <div class="location-copy">
+          <p class="section-kicker">Location</p>
+          <h2>Set above the city, minutes from its best tables and galleries.</h2>
+          <p>
+            A private drive leads to the lobby terrace, with concierge transfers to the
+            airport, lake district, and evening dining routes.
+          </p>
+        </div>
+        <div class="location-panel">
+          <strong>18 Cloud Terrace Avenue</strong>
+          <span>Kunming, Yunnan</span>
+          <span>Airport transfer: 28 minutes</span>
+          <span>Concierge: 24 hours</span>
+        </div>
+      </section>
+
+      <section class="reserve section-band" id="reserve">
+        <div>
+          <p class="section-kicker">Reservations</p>
+          <h2>Begin with a private request.</h2>
+          <p>
+            Share your dates and preferences. Our reservations team will shape the room,
+            arrival, dining, and city access around your stay.
+          </p>
+        </div>
+        <form class="reserve-form">
+          <label>
+            Name
+            <input type="text" name="name" placeholder="Your name" />
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" placeholder="you@example.com" />
+          </label>
+          <label>
+            Stay Dates
+            <input type="text" name="dates" placeholder="July 18 - July 21" />
+          </label>
+          <button type="submit">Request Availability</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>Aurelia Grand Hotel</span>
+      <span>Private stays · Fine dining · Spa · Concierge</span>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
